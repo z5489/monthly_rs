@@ -38494,5 +38494,9 @@
   "VRSUY": {
     "sector": "Industrials",
     "industry": "Security & Protection Services"
+  },
+  "TRPRF": {
+    "sector": "Unknown",
+    "industry": "Unknown"
   }
 }
