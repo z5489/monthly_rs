@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:23:28Z",
+  "generated_at": "2026-12-26T12:15:30Z",
   "benchmark_date": "2026-12-24",
   "tickers": [
     {
@@ -36236,7 +36236,7 @@
     },
     {
       "ticker": "BEP",
-      "name": "Brookfield Renewable Partners L.P.",
+      "name": "Brookfield Renewable Partners Inc.",
       "daily_pct": -3.59,
       "one_month_pct": 14.97,
       "rs_sts_spy": 51,
@@ -43288,7 +43288,7 @@
       "ibd_raw": 0.9883,
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "ibd_rs": 46
+      "ibd_rs": 47
     },
     {
       "ticker": "MXL",
@@ -49972,7 +49972,7 @@
       "ibd_raw": 0.9825,
       "sector": "Consumer Staples",
       "industry": "Packaged Foods",
-      "ibd_rs": 45
+      "ibd_rs": 46
     },
     {
       "ticker": "LDSCY",
@@ -54116,7 +54116,7 @@
       "ibd_raw": 0.9376,
       "sector": "Industrials",
       "industry": "Railroads",
-      "ibd_rs": 36
+      "ibd_rs": 37
     },
     {
       "ticker": "CBUMF",
@@ -55572,7 +55572,7 @@
       "ibd_raw": 1.3853,
       "sector": "Real Estate",
       "industry": "Real Estate Investment Trusts",
-      "ibd_rs": 94
+      "ibd_rs": 93
     },
     {
       "ticker": "VLMTY",
@@ -57308,7 +57308,7 @@
       "ibd_raw": 1.0607,
       "sector": "Real Estate",
       "industry": "REIT - Office",
-      "ibd_rs": 62
+      "ibd_rs": 61
     },
     {
       "ticker": "LAZ",
@@ -59642,7 +59642,7 @@
       "ibd_raw": 1.2038,
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "ibd_rs": 84
+      "ibd_rs": 83
     },
     {
       "ticker": "AXXTF",
@@ -76722,7 +76722,7 @@
       "ibd_raw": 0.9932,
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
-      "ibd_rs": 47
+      "ibd_rs": 48
     },
     {
       "ticker": "NGL",
@@ -95170,7 +95170,7 @@
       "ibd_raw": 1.0547,
       "sector": "Consumer Discretionary",
       "industry": "RETAIL: Building Materials",
-      "ibd_rs": 61
+      "ibd_rs": 60
     },
     {
       "ticker": "GS",
@@ -98944,7 +98944,7 @@
         1.0,
         0.2401,
         0.2757,
-        0.2173,
+        0.2174,
         0.0071,
         0.2447,
         0.2708,
@@ -108138,7 +108138,7 @@
       "ibd_raw": 1.1253,
       "sector": "Consumer Discretionary",
       "industry": "Restaurants",
-      "ibd_rs": 74
+      "ibd_rs": 73
     },
     {
       "ticker": "IX",
@@ -114746,7 +114746,7 @@
       "ibd_raw": 0.7775,
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "ibd_rs": 15
+      "ibd_rs": 16
     },
     {
       "ticker": "MTSFF",
@@ -128858,7 +128858,7 @@
       "ibd_raw": 1.0654,
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "ibd_rs": 63
+      "ibd_rs": 62
     },
     {
       "ticker": "PEN",
@@ -128971,62 +128971,6 @@
       "sector": "Industrials",
       "industry": "Marine Shipping",
       "ibd_rs": 80
-    },
-    {
-      "ticker": "RCDTF",
-      "name": "Recordati SpA",
-      "daily_pct": 0.0,
-      "one_month_pct": 0.0,
-      "rs_sts_spy": 62,
-      "rs_sts_qqq": 71,
-      "rs_bar_spy": [
-        0.0,
-        0.0321,
-        0.1836,
-        0.2247,
-        0.1991,
-        0.06,
-        0.4484,
-        0.421,
-        0.218,
-        0.2496,
-        0.1376,
-        0.1678,
-        0.1988,
-        0.3657,
-        0.4551,
-        0.4822,
-        0.6592,
-        1.0,
-        0.579,
-        0.6227
-      ],
-      "rs_bar_qqq": [
-        0.0,
-        0.0746,
-        0.2641,
-        0.3395,
-        0.3056,
-        0.2526,
-        0.6305,
-        0.5502,
-        0.3536,
-        0.3914,
-        0.265,
-        0.2825,
-        0.3492,
-        0.5012,
-        0.5428,
-        0.5205,
-        0.6487,
-        1.0,
-        0.5949,
-        0.7122
-      ],
-      "ibd_raw": 1.0136,
-      "sector": "Healthcare",
-      "industry": "Drug Manufacturers - General",
-      "ibd_rs": 52
     },
     {
       "ticker": "OLYMY",
@@ -165726,7 +165670,7 @@
       "ibd_raw": 1.0712,
       "sector": "Consumer Defensive",
       "industry": "Packaged Foods",
-      "ibd_rs": 64
+      "ibd_rs": 63
     },
     {
       "ticker": "SUPN",
@@ -167518,7 +167462,7 @@
       "ibd_raw": 0.9498,
       "sector": "Industrials",
       "industry": "Major Chemicals",
-      "ibd_rs": 38
+      "ibd_rs": 39
     },
     {
       "ticker": "COHU",
@@ -186218,7 +186162,7 @@
       "ibd_raw": 1.0208,
       "sector": "Real Estate",
       "industry": "Real Estate Services",
-      "ibd_rs": 54
+      "ibd_rs": 53
     },
     {
       "ticker": "AOD",
@@ -191124,7 +191068,7 @@
       "ibd_raw": 1.1186,
       "sector": "Utilities",
       "industry": "Utilities - Diversified",
-      "ibd_rs": 73
+      "ibd_rs": 72
     },
     {
       "ticker": "RYCEF",
@@ -196836,7 +196780,7 @@
       "ibd_raw": 0.9334,
       "sector": "Telecommunications",
       "industry": "Telecommunications Equipment",
-      "ibd_rs": 35
+      "ibd_rs": 36
     },
     {
       "ticker": "ET",
@@ -198852,7 +198796,7 @@
       "ibd_raw": 0.8812,
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "ibd_rs": 26
+      "ibd_rs": 27
     },
     {
       "ticker": "FANG",
@@ -206689,10 +206633,10 @@
         0.025,
         0.0291
       ],
-      "ibd_raw": 0.9407,
+      "ibd_raw": 0.9474,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 37
+      "ibd_rs": 38
     },
     {
       "ticker": "TPR",
@@ -209660,7 +209604,7 @@
       "ibd_raw": 1.1129,
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
-      "ibd_rs": 72
+      "ibd_rs": 71
     },
     {
       "ticker": "SNMRY",
@@ -225900,7 +225844,7 @@
       "ibd_raw": 0.9966,
       "sector": "Consumer Discretionary",
       "industry": "Other Consumer Services",
-      "ibd_rs": 48
+      "ibd_rs": 49
     },
     {
       "ticker": "GSAT",
@@ -227244,7 +227188,7 @@
       "ibd_raw": 1.0155,
       "sector": "Finance",
       "industry": "Major Banks",
-      "ibd_rs": 53
+      "ibd_rs": 52
     },
     {
       "ticker": "ISUZY",
@@ -232172,7 +232116,7 @@
       "ibd_raw": 0.7899,
       "sector": "Technology",
       "industry": "Software - Application",
-      "ibd_rs": 16
+      "ibd_rs": 17
     },
     {
       "ticker": "BLDR",
@@ -257372,7 +257316,7 @@
       "ibd_raw": 0.8745,
       "sector": "Finance",
       "industry": "Major Banks",
-      "ibd_rs": 25
+      "ibd_rs": 26
     },
     {
       "ticker": "TATYF",
@@ -276210,7 +276154,7 @@
         0.8472,
         0.5146,
         0.2672,
-        0.2098,
+        0.2099,
         0.1072,
         0.1926,
         0.1787,
