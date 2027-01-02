@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:20:59Z",
+  "generated_at": "2027-01-02T12:09:34Z",
   "benchmark_date": "2026-12-31",
   "tickers": [
     {
@@ -2912,7 +2912,7 @@
       "ibd_raw": 1.0844,
       "sector": "Consumer Cyclical",
       "industry": "Apparel Retail",
-      "ibd_rs": 69
+      "ibd_rs": 68
     },
     {
       "ticker": "GLW",
@@ -2968,7 +2968,7 @@
       "ibd_raw": 0.7376,
       "sector": "Industrials",
       "industry": "Telecommunications Equipment",
-      "ibd_rs": 13
+      "ibd_rs": 14
     },
     {
       "ticker": "SHOP",
@@ -6944,7 +6944,7 @@
       "ibd_raw": 0.9367,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "ibd_rs": 38
+      "ibd_rs": 39
     },
     {
       "ticker": "NXPI",
@@ -9800,7 +9800,7 @@
       "ibd_raw": 1.1221,
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "ibd_rs": 76
+      "ibd_rs": 75
     },
     {
       "ticker": "O",
@@ -20384,7 +20384,7 @@
       "ibd_raw": 0.9429,
       "sector": "Energy",
       "industry": "Thermal Coal",
-      "ibd_rs": 39
+      "ibd_rs": 40
     },
     {
       "ticker": "HLVTY",
@@ -24693,7 +24693,7 @@
         0.0038,
         0.0062
       ],
-      "ibd_raw": 0.2284,
+      "ibd_raw": 0.2145,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
       "ibd_rs": 1
@@ -25368,7 +25368,7 @@
       "ibd_raw": 1.0798,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 68
+      "ibd_rs": 67
     },
     {
       "ticker": "TU",
@@ -28168,7 +28168,7 @@
       "ibd_raw": 1.0892,
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "ibd_rs": 70
+      "ibd_rs": 69
     },
     {
       "ticker": "WPC",
@@ -32592,7 +32592,7 @@
       "ibd_raw": 1.047,
       "sector": "Utilities",
       "industry": "Utilities - Diversified",
-      "ibd_rs": 62
+      "ibd_rs": 61
     },
     {
       "ticker": "TKGSY",
@@ -38080,7 +38080,7 @@
       "ibd_raw": 0.8942,
       "sector": "Energy",
       "industry": "Electrical Products",
-      "ibd_rs": 30
+      "ibd_rs": 31
     },
     {
       "ticker": "TIMB",
@@ -38136,7 +38136,7 @@
       "ibd_raw": 0.9578,
       "sector": "Telecommunications",
       "industry": "Telecommunications Equipment",
-      "ibd_rs": 42
+      "ibd_rs": 43
     },
     {
       "ticker": "MALRY",
@@ -40152,7 +40152,7 @@
       "ibd_raw": 1.1974,
       "sector": "Industrials",
       "industry": "Steel/Iron Ore",
-      "ibd_rs": 85
+      "ibd_rs": 84
     },
     {
       "ticker": "SAPMY",
@@ -49395,26 +49395,6 @@
       "ibd_rs": 73
     },
     {
-      "ticker": "VAL",
-      "name": "Valaris Ltd",
-      "daily_pct": 0.0,
-      "one_month_pct": 0.0,
-      "rs_sts_spy": 0,
-      "rs_sts_qqq": 0,
-      "rs_bar_spy": [
-        1.0,
-        0.0
-      ],
-      "rs_bar_qqq": [
-        1.0,
-        0.0
-      ],
-      "ibd_raw": 1.0,
-      "sector": "Energy",
-      "industry": "Oil & Gas Production",
-      "ibd_rs": 51
-    },
-    {
       "ticker": "MNESP",
       "name": "MSA Safety Incorporated",
       "daily_pct": 0.0,
@@ -53780,7 +53760,7 @@
       "ibd_raw": 0.9114,
       "sector": "Finance",
       "industry": "Major Banks",
-      "ibd_rs": 33
+      "ibd_rs": 34
     },
     {
       "ticker": "FINN",
@@ -56636,7 +56616,7 @@
       "ibd_raw": 1.1375,
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "ibd_rs": 78
+      "ibd_rs": 77
     },
     {
       "ticker": "GMVHF",
@@ -72390,11 +72370,11 @@
         0.9204,
         0.9635,
         0.86,
-        0.8773,
+        0.8774,
         1.0,
         0.7246,
         0.7813,
-        0.7465,
+        0.7466,
         0.3632,
         0.0,
         0.0102,
@@ -72690,7 +72670,7 @@
       "ibd_raw": 0.9911,
       "sector": "Finance",
       "industry": "Major Banks",
-      "ibd_rs": 49
+      "ibd_rs": 50
     },
     {
       "ticker": "FRPT",
@@ -83330,7 +83310,7 @@
       "ibd_raw": 0.9618,
       "sector": "Technology",
       "industry": "EDP Services",
-      "ibd_rs": 43
+      "ibd_rs": 44
     },
     {
       "ticker": "SESPF",
@@ -88956,7 +88936,7 @@
       "ibd_raw": 0.8384,
       "sector": "Finance",
       "industry": "Finance: Consumer Services",
-      "ibd_rs": 22
+      "ibd_rs": 23
     },
     {
       "ticker": "OILRF",
@@ -91420,7 +91400,7 @@
       "ibd_raw": 0.9868,
       "sector": "Real Estate",
       "industry": "Real Estate Investment Trusts",
-      "ibd_rs": 48
+      "ibd_rs": 49
     },
     {
       "ticker": "SHPPF",
@@ -93493,62 +93473,6 @@
       "sector": "Technology",
       "industry": "Computer Software: Prepackaged Software",
       "ibd_rs": 98
-    },
-    {
-      "ticker": "JWLLF",
-      "name": "Jamieson Wellness Inc",
-      "daily_pct": 0.0,
-      "one_month_pct": -1.57,
-      "rs_sts_spy": 26,
-      "rs_sts_qqq": 21,
-      "rs_bar_spy": [
-        0.2114,
-        0.0285,
-        0.5393,
-        0.4181,
-        0.153,
-        0.1457,
-        0.0,
-        0.0392,
-        0.0797,
-        0.2965,
-        0.4128,
-        0.3443,
-        0.5724,
-        1.0,
-        0.4583,
-        0.5834,
-        0.6172,
-        0.4311,
-        0.359,
-        0.2644
-      ],
-      "rs_bar_qqq": [
-        0.1568,
-        0.0771,
-        0.645,
-        0.4606,
-        0.1675,
-        0.1876,
-        0.0,
-        0.026,
-        0.1251,
-        0.3507,
-        0.4125,
-        0.3029,
-        0.4916,
-        1.0,
-        0.4044,
-        0.6287,
-        0.6861,
-        0.4557,
-        0.3626,
-        0.2127
-      ],
-      "ibd_raw": 1.0368,
-      "sector": "Consumer Defensive",
-      "industry": "Packaged Foods",
-      "ibd_rs": 60
     },
     {
       "ticker": "SAFT",
@@ -98644,7 +98568,7 @@
       "ibd_raw": 0.8986,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 31
+      "ibd_rs": 32
     },
     {
       "ticker": "SYK",
@@ -99764,7 +99688,7 @@
       "ibd_raw": 1.1302,
       "sector": "Financial Services",
       "industry": "Asset Management",
-      "ibd_rs": 77
+      "ibd_rs": 76
     },
     {
       "ticker": "ITOCY",
@@ -100268,7 +100192,7 @@
       "ibd_raw": 0.9963,
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "ibd_rs": 50
+      "ibd_rs": 51
     },
     {
       "ticker": "MITSF",
@@ -101892,7 +101816,7 @@
       "ibd_raw": 1.0744,
       "sector": "Consumer Discretionary",
       "industry": "Marine Transportation",
-      "ibd_rs": 67
+      "ibd_rs": 66
     },
     {
       "ticker": "ANZGF",
@@ -102722,7 +102646,7 @@
       "ibd_raw": 0.952,
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
-      "ibd_rs": 41
+      "ibd_rs": 42
     },
     {
       "ticker": "AON",
@@ -102778,7 +102702,7 @@
       "ibd_raw": 1.0418,
       "sector": "Finance",
       "industry": "Specialty Insurers",
-      "ibd_rs": 61
+      "ibd_rs": 60
     },
     {
       "ticker": "MURGY",
@@ -105360,18 +105284,18 @@
       "ticker": "LOBLY",
       "name": "Loblaw Companies Limited",
       "daily_pct": -2.78,
-      "one_month_pct": 0.51,
+      "one_month_pct": 0.5,
       "rs_sts_spy": 54,
       "rs_sts_qqq": 53,
       "rs_bar_spy": [
-        0.3143,
-        0.5786,
-        0.6734,
-        0.6292,
-        0.588,
-        0.7597,
-        0.7261,
-        0.8141,
+        0.3146,
+        0.579,
+        0.6738,
+        0.6295,
+        0.5883,
+        0.76,
+        0.7264,
+        0.8144,
         1.0,
         0.5578,
         0.1956,
@@ -105386,14 +105310,14 @@
         0.5409
       ],
       "rs_bar_qqq": [
-        0.3739,
-        0.7238,
-        0.8699,
-        0.7899,
-        0.7005,
-        0.8884,
-        0.7646,
-        0.8698,
+        0.3742,
+        0.7241,
+        0.8702,
+        0.7902,
+        0.7008,
+        0.8887,
+        0.7649,
+        0.8701,
         1.0,
         0.5145,
         0.0885,
@@ -110002,7 +109926,7 @@
       "ibd_raw": 0.9721,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 45
+      "ibd_rs": 46
     },
     {
       "ticker": "DTGHF",
@@ -118290,7 +118214,7 @@
       "ibd_raw": 0.7487,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 14
+      "ibd_rs": 15
     },
     {
       "ticker": "FFIV",
@@ -120586,7 +120510,7 @@
       "ibd_raw": 0.9774,
       "sector": "Finance",
       "industry": "Commercial Banks",
-      "ibd_rs": 46
+      "ibd_rs": 47
     },
     {
       "ticker": "NATKY",
@@ -121146,7 +121070,7 @@
       "ibd_raw": 0.8554,
       "sector": "Communication Services",
       "industry": "Telecom Services",
-      "ibd_rs": 24
+      "ibd_rs": 25
     },
     {
       "ticker": "GIS",
@@ -144946,7 +144870,7 @@
       "ibd_raw": 0.7218,
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "ibd_rs": 12
+      "ibd_rs": 13
     },
     {
       "ticker": "BYD",
@@ -150658,7 +150582,7 @@
       "ibd_raw": 0.8464,
       "sector": "Utilities",
       "industry": "Natural Gas Distribution",
-      "ibd_rs": 23
+      "ibd_rs": 24
     },
     {
       "ticker": "SEB",
@@ -156334,7 +156258,7 @@
       "ibd_raw": 0.9485,
       "sector": "Real Estate",
       "industry": "REIT - Residential",
-      "ibd_rs": 40
+      "ibd_rs": 41
     },
     {
       "ticker": "SPASF",
@@ -173638,7 +173562,7 @@
       "ibd_raw": 0.5294,
       "sector": "Consumer Discretionary",
       "industry": "Services-Misc. Amusement & Recreation",
-      "ibd_rs": 4
+      "ibd_rs": 5
     },
     {
       "ticker": "TY",
@@ -191988,7 +191912,7 @@
       "ibd_raw": 1.1175,
       "sector": "Finance",
       "industry": "Finance: Consumer Services",
-      "ibd_rs": 75
+      "ibd_rs": 74
     },
     {
       "ticker": "UNLYF",
@@ -192548,7 +192472,7 @@
       "ibd_raw": 0.8277,
       "sector": "Finance",
       "industry": "Major Banks",
-      "ibd_rs": 21
+      "ibd_rs": 22
     },
     {
       "ticker": "MO",
@@ -199548,7 +199472,7 @@
       "ibd_raw": 1.2227,
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "ibd_rs": 87
+      "ibd_rs": 86
     },
     {
       "ticker": "MCHPP",
@@ -207108,7 +207032,7 @@
       "ibd_raw": 1.0691,
       "sector": "Consumer Staples",
       "industry": "Packaged Foods",
-      "ibd_rs": 66
+      "ibd_rs": 65
     },
     {
       "ticker": "VEEV",
@@ -207444,7 +207368,7 @@
       "ibd_raw": 1.0628,
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "ibd_rs": 65
+      "ibd_rs": 64
     },
     {
       "ticker": "RJF",
@@ -212428,7 +212352,7 @@
       "ibd_raw": 0.9311,
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "ibd_rs": 37
+      "ibd_rs": 38
     },
     {
       "ticker": "TQLCF",
@@ -221108,7 +221032,7 @@
       "ibd_raw": 0.9162,
       "sector": "Industrials",
       "industry": "Industrial Distribution",
-      "ibd_rs": 34
+      "ibd_rs": 35
     },
     {
       "ticker": "SOLS",
@@ -238412,7 +238336,7 @@
       "ibd_raw": 0.9056,
       "sector": "Basic Materials",
       "industry": "Chemicals",
-      "ibd_rs": 32
+      "ibd_rs": 33
     },
     {
       "ticker": "MAC",
@@ -242052,7 +241976,7 @@
       "ibd_raw": 0.9813,
       "sector": "Technology",
       "industry": "Software - Application",
-      "ibd_rs": 47
+      "ibd_rs": 48
     },
     {
       "ticker": "JDSPY",
@@ -248268,7 +248192,7 @@
       "ibd_raw": 1.2092,
       "sector": "Utilities",
       "industry": "Electric Utilities: Central",
-      "ibd_rs": 86
+      "ibd_rs": 85
     },
     {
       "ticker": "MANE",
@@ -251334,7 +251258,7 @@
         0.3459,
         0.3223,
         0.2368,
-        0.4723,
+        0.4722,
         0.6724,
         0.8905,
         0.8541,
@@ -263352,7 +263276,7 @@
       "ibd_raw": 1.413,
       "sector": "Consumer Defensive",
       "industry": "Grocery Stores",
-      "ibd_rs": 95
+      "ibd_rs": 94
     },
     {
       "ticker": "SHHFF",
@@ -266620,7 +266544,7 @@
       "ibd_raw": 0.9669,
       "sector": "Finance",
       "industry": "Real Estate",
-      "ibd_rs": 44
+      "ibd_rs": 45
     },
     {
       "ticker": "YLLXF",
@@ -269977,7 +269901,7 @@
         0.0929,
         1.0
       ],
-      "ibd_raw": 21.2146,
+      "ibd_raw": 21.2147,
       "sector": "Consumer Cyclical",
       "industry": "Leisure",
       "ibd_rs": 99
@@ -270820,7 +270744,7 @@
       "ibd_raw": 0.8884,
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
-      "ibd_rs": 29
+      "ibd_rs": 30
     },
     {
       "ticker": "GLUE",

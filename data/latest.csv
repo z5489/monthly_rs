@@ -50,8 +50,8 @@ ALIZY,Allianz SE,-1.57,-0.26,68,56,77,Financial Services,Insurance - Diversified
 EADSY,Airbus SE,-0.83,-0.13,62,63,58,Industrials,Aerospace & Defense
 SMEGF,Siemens Energy AG,-1.36,5.99,92,96,28,Industrials,Specialty Industrial Machinery
 DTEGY,Deutsche Telekom AG,0.0,3.99,100,100,54,Communication Services,Telecom Services
-FRCOF,"Fast Retailing Co., Ltd.",-2.6,-12.04,23,22,69,Consumer Cyclical,Apparel Retail
-GLW,Corning Incorporated,-1.91,-11.48,0,0,13,Industrials,Telecommunications Equipment
+FRCOF,"Fast Retailing Co., Ltd.",-2.6,-12.04,23,22,68,Consumer Cyclical,Apparel Retail
+GLW,Corning Incorporated,-1.91,-11.48,0,0,14,Industrials,Telecommunications Equipment
 SHOP,Shopify Inc.,-2.24,20.73,86,84,89,Technology,Computer Software: Prepackaged Software
 IBDSF,"Iberdrola, S.A.",-1.23,-1.77,0,13,65,Utilities,Utilities - Diversified
 RYCEY,Rolls-Royce Holdings plc,-2.54,3.19,43,49,59,Industrials,Aerospace & Defense
@@ -122,7 +122,7 @@ BCLYF,Barclays PLC,2.34,-3.5,52,47,24,Financial Services,Banks - Diversified
 AMXOF,"América Móvil, S.A.B. de C.V.",0.0,1.19,75,77,97,Communication Services,Telecom Services
 OVCHY,Oversea-Chinese Banking Corporation Limited,0.13,-8.59,18,24,49,Financial Services,Banks - Regional
 NABZY,National Australia Bank Limited,-0.86,-7.99,27,30,26,Financial Services,Banks - Diversified
-CHGCY,"Chugai Pharmaceutical Co., Ltd.",-0.97,-6.45,0,1,38,Healthcare,Drug Manufacturers - General
+CHGCY,"Chugai Pharmaceutical Co., Ltd.",-0.97,-6.45,0,1,39,Healthcare,Drug Manufacturers - General
 NXPI,NXP Semiconductors N.V.,-1.7,-0.26,38,31,79,Technology,Semiconductors
 LLDTF,Lloyds Banking Group plc,0.0,-0.83,60,59,32,Financial Services,Banks - Regional
 RACE,Ferrari N.V.,-0.78,1.57,58,60,71,Industrials,Auto Manufacturing
@@ -173,7 +173,7 @@ GWW,"W.W. Grainger, Inc.",-1.76,-3.5,1,5,82,Industrials,Office Equipment/Supplie
 RELX,RELX PLC,-0.68,4.14,74,61,89,Consumer Discretionary,Business Services
 MPNGY,Meituan,1.03,4.17,53,49,30,Consumer Cyclical,Internet Retail
 TGT,Target Corporation,-0.92,-10.96,10,11,89,Consumer Discretionary,Department/Specialty Retail Stores
-THLLY,Thales S.A.,-1.0,13.08,88,83,76,Industrials,Aerospace & Defense
+THLLY,Thales S.A.,-1.0,13.08,88,83,75,Industrials,Aerospace & Defense
 O,Realty Income Corporation,-1.63,-2.34,9,20,58,Real Estate,Real Estate Investment Trusts
 RLXXF,RELX PLC,0.94,5.56,72,67,90,Industrials,Specialty Business Services
 THLEF,Thales S.A.,-4.66,7.66,56,53,70,Industrials,Aerospace & Defense
@@ -362,7 +362,7 @@ NWWCF,New China Life Insurance Company Ltd.,5.8,-1.04,100,98,88,Financial Servic
 CEBCF,China Everbright Bank Company Limited,0.0,44.99,100,100,95,Financial Services,Banks - Regional
 JBHT,"J.B. Hunt Transport Services, Inc.",-0.31,-5.9,29,31,50,Industrials,Trucking Freight/Courier Services
 VRSN,"VeriSign, Inc.",-0.42,4.76,100,100,93,Technology,EDP Services
-YZCHF,Yankuang Energy Group Company Limited,0.0,5.04,95,88,39,Energy,Thermal Coal
+YZCHF,Yankuang Energy Group Company Limited,0.0,5.04,95,88,40,Energy,Thermal Coal
 HLVTY,Helvetia Baloise Holding AG,0.0,13.34,61,59,60,Financial Services,Insurance - Diversified
 ES,Eversource Energy,-0.58,-4.09,16,23,60,Utilities,Electric Utilities: Central
 LUNMF,Lundin Mining Corporation,6.05,2.84,100,85,19,Basic Materials,Copper
@@ -451,7 +451,7 @@ CHTR,"Charter Communications, Inc.",-0.86,16.65,85,80,87,Telecommunications,Cabl
 GNENF,"Ganfeng Lithium Group Co., Ltd.",0.31,-1.96,91,96,4,Basic Materials,Chemicals
 KKPNY,Koninklijke KPN N.V.,0.39,8.69,79,75,73,Communication Services,Telecom Services
 KKPNF,Koninklijke KPN N.V.,0.79,8.3,73,69,67,Communication Services,Telecom Services
-MDIBF,Mediobanca Banca di Credito Finanziario S.p.A.,0.0,0.0,30,31,68,Financial Services,Banks - Regional
+MDIBF,Mediobanca Banca di Credito Finanziario S.p.A.,0.0,0.0,30,31,67,Financial Services,Banks - Regional
 TU,TELUS Corporation,0.3,-2.47,53,54,57,Telecommunications,Telecommunications Equipment
 PKG,Packaging Corporation of America,-2.13,-6.84,5,13,57,Consumer Discretionary,Containers/Packaging
 RS,"Reliance, Inc.",-0.88,-3.7,28,33,83,Industrials,Metal Fabrications
@@ -501,7 +501,7 @@ CTTAF,Continental Aktiengesellschaft,0.0,10.62,76,72,68,Consumer Cyclical,Auto P
 NPXYY,Nippon Sanso Holdings Corporation,-0.89,-8.59,8,11,67,Basic Materials,Chemicals
 JBAXY,Julius Bär Gruppe AG,-1.17,-1.57,84,60,30,Financial Services,Asset Management
 UNBLF,Unibail-Rodamco-Westfield SE,-1.95,-3.62,16,15,39,Real Estate,REIT - Retail
-CTTAY,Continental Aktiengesellschaft,-0.71,7.74,65,60,70,Consumer Cyclical,Auto Parts
+CTTAY,Continental Aktiengesellschaft,-0.71,7.74,65,60,69,Consumer Cyclical,Auto Parts
 WPC,W. P. Carey Inc.,-2.14,-3.54,0,11,45,Real Estate,Real Estate Investment Trusts
 KWHIY,"Kawasaki Heavy Industries, Ltd.",-0.4,13.56,100,100,17,Industrials,Specialty Industrial Machinery
 WMG,Warner Music Group Corp.,-0.62,2.43,60,58,88,Consumer Discretionary,Services-Misc. Amusement & Recreation
@@ -580,7 +580,7 @@ MTRAF,Metro Inc.,0.0,-1.95,46,45,46,Consumer Defensive,Grocery Stores
 TMTNY,Toromont Industries Ltd.,-5.46,-4.98,11,17,25,Industrials,Industrial Distribution
 SWGAF,The Swatch Group AG,0.0,0.0,30,31,47,Consumer Cyclical,Luxury Goods
 UUGRY,United Utilities Group PLC,-1.07,-8.05,0,5,70,Utilities,Utilities - Regulated Water
-OGFGY,Origin Energy Limited,-3.67,-4.7,33,38,62,Utilities,Utilities - Diversified
+OGFGY,Origin Energy Limited,-3.67,-4.7,33,38,61,Utilities,Utilities - Diversified
 TKGSY,"Tokyo Gas Co.,Ltd.",-2.35,-1.83,50,41,73,Utilities,Utilities - Regulated Gas
 JRONY,"Jerónimo Martins, SGPS, S.A.",-0.41,-4.37,52,56,47,Consumer Defensive,Food Distribution
 U,Unity Software Inc.,-0.85,-0.58,77,71,96,Technology,Computer Software: Prepackaged Software
@@ -678,8 +678,8 @@ WTRG,"Essential Utilities, Inc.",-0.5,-0.76,12,20,84,Utilities,Water Supply
 TSGTY,Tsingtao Brewery Company Limited,0.91,13.74,100,100,69,Consumer Defensive,Beverages - Brewers
 ICLR,ICON Public Limited Company,0.14,0.09,51,47,94,Health Care,Biotechnology: Commercial Physical & Biological Resarch
 SCI,Service Corporation International,-0.79,2.41,61,46,42,Consumer Discretionary,Other Consumer Services
-POWL,"Powell Industries, Inc.",-2.47,-15.76,5,0,30,Energy,Electrical Products
-TIMB,TIM S.A.,-0.32,-2.91,48,50,42,Telecommunications,Telecommunications Equipment
+POWL,"Powell Industries, Inc.",-2.47,-15.76,5,0,31,Energy,Electrical Products
+TIMB,TIM S.A.,-0.32,-2.91,48,50,43,Telecommunications,Telecommunications Equipment
 MALRY,Mineral Resources Limited,1.11,2.99,94,98,16,Basic Materials,Other Industrial Metals & Mining
 MALRF,Mineral Resources Limited,0.0,-40.82,3,3,9,Basic Materials,Other Industrial Metals & Mining
 RIOT,"Riot Platforms, Inc.",0.0,-17.91,5,5,60,Finance,Finance: Consumer Services
@@ -715,7 +715,7 @@ CYTK,"Cytokinetics, Incorporated",-0.75,-23.18,0,1,12,Health Care,Biotechnology:
 SARO,"StandardAero, Inc.",-1.84,-4.32,0,0,73,Industrials,Aerospace
 BNTGY,Brenntag SE,-1.28,-7.01,19,22,35,Basic Materials,Specialty Chemicals
 BNTGF,Brenntag SE,0.0,-5.34,27,32,33,Basic Materials,Specialty Chemicals
-TX,Ternium S.A.,-1.0,-0.49,68,56,85,Industrials,Steel/Iron Ore
+TX,Ternium S.A.,-1.0,-0.49,68,56,84,Industrials,Steel/Iron Ore
 SAPMY,Saipem SpA,3.48,11.21,100,100,95,Energy,Oil & Gas Equipment & Services
 ALSN,"Allison Transmission Holdings, Inc.",-0.96,-3.12,22,26,70,Consumer Discretionary,Auto Parts:O.E.M.
 UZAPF,Flughafen Zürich AG,0.0,-10.29,25,27,21,Industrials,Airports & Air Services
@@ -881,7 +881,6 @@ AUGO,Aura Minerals Inc.,1.79,-6.95,15,15,40,Basic Materials,Gold
 SBFFF,SBM Offshore N.V.,0.0,5.18,55,51,71,Energy,Oil & Gas Equipment & Services
 RADLY,Raia Drogasil S.A.,-3.25,-7.34,40,35,17,Healthcare,Pharmaceutical Retailers
 EDNMY,Edenred SE,-0.37,-0.37,50,45,73,Financial Services,Credit Services
-VAL,Valaris Ltd,0.0,0.0,0,0,51,Energy,Oil & Gas Production
 MNESP,MSA Safety Incorporated,0.0,0.0,30,31,34,Industrials,Security & Protection Services
 OTGLY,CD Projekt Red S.A.,-2.01,2.5,63,56,73,Communication Services,Electronic Gaming & Multimedia
 OMF,"OneMain Holdings, Inc.",-0.13,-5.92,19,27,41,Finance,Finance: Consumer Services
@@ -959,7 +958,7 @@ ETCMY,Eutelsat Communications S.A.,-2.44,3.9,76,72,27,Communication Services,Tel
 BC,Brunswick Corporation,-1.17,-5.72,15,22,49,Industrials,Industrial Machinery/Components
 MCY,Mercury General Corporation,0.21,-9.41,15,13,14,Finance,Property-Casualty Insurers
 LB,LandBridge Corporation,-3.42,1.34,77,71,85,Energy,Oil & Gas Production
-HOMB,"Home BancShares, Inc.",0.04,-10.74,8,12,33,Finance,Major Banks
+HOMB,"Home BancShares, Inc.",0.04,-10.74,8,12,34,Finance,Major Banks
 FINN,"First National of Nebraska, Inc.",0.0,3.87,93,87,75,Financial Services,Banks - Regional
 THKLY,"THK Co., Ltd.",-2.53,13.48,87,87,36,Industrials,Specialty Industrial Machinery
 AVAL,Grupo Aval Acciones y Valores S.A.,0.52,-2.73,35,34,14,Finance,Commercial Banks
@@ -1010,7 +1009,7 @@ HLNE,Hamilton Lane Incorporated,-2.02,-17.61,0,0,17,Finance,Investment Managers
 PMNXF,Perseus Mining Limited,-1.48,-9.93,0,5,50,Basic Materials,Gold
 PAGP,"Plains GP Holdings, L.P.",-0.95,-0.69,56,53,80,Energy,Natural Gas Distribution
 PBF,PBF Energy Inc.,3.8,7.93,100,100,94,Energy,Integrated oil Companies
-ATDRY,Autotrader Group plc,-0.55,5.26,54,49,78,Communication Services,Internet Content & Information
+ATDRY,Autotrader Group plc,-0.55,5.26,54,49,77,Communication Services,Internet Content & Information
 GMVHF,Entain Plc,-0.38,6.27,57,49,32,Consumer Cyclical,Gambling
 HSHZY,Hoshizaki Corporation,0.0,0.97,28,27,42,Industrials,Specialty Industrial Machinery
 LBRT,Liberty Energy Inc.,-4.44,-9.33,48,44,6,Energy,Oilfield Services/Equipment
@@ -1297,7 +1296,7 @@ TARS,"Tarsus Pharmaceuticals, Inc.",1.21,-13.03,13,13,52,Health Care,Biotechnolo
 VERA,"Vera Therapeutics, Inc.",2.04,-16.61,32,32,20,Health Care,Biotechnology: Pharmaceutical Preparations
 PPAAF,PT Perusahaan Gas Negara (Persero) Tbk,0.0,7.27,38,36,9,Utilities,Utilities - Regulated Gas
 HUBG,"Hub Group, Inc.",0.22,-18.32,4,5,4,Industrials,Integrated Freight & Logistics
-FRMEP,First Merchants Corporation,-1.13,-3.48,34,31,49,Finance,Major Banks
+FRMEP,First Merchants Corporation,-1.13,-3.48,34,31,50,Finance,Major Banks
 FRPT,"Freshpet, Inc.",1.79,-5.02,42,40,68,Consumer Staples,Packaged Foods
 THUPY,Thule Group AB (publ),0.0,2.97,100,83,53,Consumer Cyclical,Leisure
 CEPU,Central Puerto S.A.,0.16,13.35,98,97,27,Utilities,Electric Utilities: Central
@@ -1487,7 +1486,7 @@ BDJ,BlackRock Enhanced Equity Dividend Trust,-1.5,-6.82,0,5,55,Finance,Finance C
 GPEAF,Great Portland Estates Plc,0.0,6.92,50,46,89,Real Estate,REIT - Office
 TCBK,TriCo Bancshares,0.65,-9.72,13,13,26,Finance,Major Banks
 ANAB,"AnaptysBio, Inc.",-0.58,-8.37,18,19,72,Health Care,Biotechnology: Pharmaceutical Preparations
-CLVT,Clarivate Plc,-1.44,-2.37,17,11,43,Technology,EDP Services
+CLVT,Clarivate Plc,-1.44,-2.37,17,11,44,Technology,EDP Services
 SESPF,SeSa S.p.A.,0.0,0.0,30,31,54,Technology,Information Technology Services
 HOPE,"Hope Bancorp, Inc.",0.19,-11.88,9,9,24,Finance,Major Banks
 BELGF,Bellevue Gold Limited,1.76,-3.01,17,17,42,Basic Materials,Gold
@@ -1588,7 +1587,7 @@ PBTDF,Plover Bay Technologies Limited,0.0,23.46,100,100,90,Technology,Communicat
 SHAZ,SharonAI Holdings Inc.,-5.53,-1.11,52,52,9,Technology,EDP Services
 AIIR,AIR Global PLC,3.45,16.19,100,100,33,Consumer Discretionary,Tobacco
 VLTAF,Voltalia SA,0.0,-10.24,16,15,5,Utilities,Utilities - Renewable
-PGY,Pagaya Technologies Ltd.,-2.02,-10.38,0,0,22,Finance,Finance: Consumer Services
+PGY,Pagaya Technologies Ltd.,-2.02,-10.38,0,0,23,Finance,Finance: Consumer Services
 OILRF,Oil Refineries Ltd.,0.0,-3.23,20,22,78,Energy,Oil & Gas Refining & Marketing
 MPLT,"MapLight Therapeutics, Inc.",-3.83,-13.87,28,20,3,Health Care,Biotechnology: Pharmaceutical Preparations
 ENR,"Energizer Holdings, Inc.",-3.6,-8.88,0,0,92,Miscellaneous,Industrial Machinery/Components
@@ -1632,7 +1631,7 @@ AKTS,"Aktis Oncology, Inc.",-1.55,-12.09,0,0,16,Health Care,Biotechnology: Pharm
 FLTCF,Filtronic plc,-0.38,-17.09,2,3,26,Technology,Communication Equipment
 HQH,Abrdn Healthcare Investors,-0.15,-9.14,7,8,68,Finance,Finance Companies
 PRCH,"Porch Group, Inc.",-0.46,6.56,82,71,98,Technology,Computer Software: Prepackaged Software
-CIMN,CIMN,0.08,-1.46,30,31,48,Real Estate,Real Estate Investment Trusts
+CIMN,CIMN,0.08,-1.46,30,31,49,Real Estate,Real Estate Investment Trusts
 SHPPF,Redcare Pharmacy NV,0.0,-0.44,30,31,73,Healthcare,Pharmaceutical Retailers
 NWPX,"NWPX Infrastructure, Inc.",-1.23,-9.53,0,0,32,Industrials,Steel/Iron Ore
 CSR,Centerspace,-2.6,2.51,47,41,56,Real Estate,Real Estate Investment Trusts
@@ -1670,7 +1669,6 @@ CRVS,"Corvus Pharmaceuticals, Inc.",-2.36,-20.13,1,2,31,Health Care,Biotechnolog
 HBT,"HBT Financial, Inc.",-0.61,-11.76,2,5,58,Finance,Major Banks
 BJCHF,Beijing Capital International Airport Company Limited,-11.76,-25.0,4,5,9,Industrials,Airports & Air Services
 AMPL,"Amplitude, Inc.",-0.15,-0.41,54,46,98,Technology,Computer Software: Prepackaged Software
-JWLLF,Jamieson Wellness Inc,0.0,-1.57,26,21,60,Consumer Defensive,Packaged Foods
 SAFT,"Safety Insurance Group, Inc.",-0.03,0.41,31,33,89,Finance,Property-Casualty Insurers
 ODC,Oil-Dri Corporation of America,-0.46,0.99,30,32,34,Consumer Discretionary,Miscellaneous manufacturing industries
 ETW,Eaton Vance Tax-Managed Global Buy-Write Opportunities Fund,-0.67,-2.85,48,43,51,Finance,Investment Managers
@@ -1761,7 +1759,7 @@ AIQUY,L'Air Liquide S.A.,-0.76,-6.8,13,19,54,Basic Materials,Specialty Chemicals
 EBBGF,Enbridge Inc.,0.4,0.21,36,36,61,Energy,Oil & Gas Midstream
 BNPQY,BNP Paribas SA,-1.5,-1.19,57,50,55,Financial Services,Banks - Regional
 ESOCF,Enel SpA,1.18,-6.6,16,15,47,Utilities,Utilities - Diversified
-ISNPY,Intesa Sanpaolo S.p.A.,-1.37,-3.57,45,47,31,Financial Services,Banks - Regional
+ISNPY,Intesa Sanpaolo S.p.A.,-1.37,-3.57,45,47,32,Financial Services,Banks - Regional
 SYK,Stryker Corporation,-0.65,-8.05,8,16,40,Health Care,Medical/Dental Instruments
 MRAAF,"Murata Manufacturing Co., Ltd.",-0.56,-9.54,11,13,33,Technology,Electronic Components
 BYDDF,BYD Company Limited,0.94,5.77,73,66,11,Consumer Cyclical,Auto Manufacturers
@@ -1781,7 +1779,7 @@ MAR,"Marriott International, Inc.",-2.1,-6.4,16,18,81,Consumer Discretionary,Hot
 GPMXY,"Grupo México, S.A.B. de C.V.",4.33,7.04,78,80,37,Basic Materials,Other Industrial Metals & Mining
 BNY,The Bank of New York Mellon Corporation,-1.13,-7.77,2,14,62,Finance,Major Banks
 AXAHF,AXA SA,0.0,3.19,73,59,69,Financial Services,Insurance - Diversified
-BRCFF,Brookfield Corporation Ltd.,0.0,1.91,40,34,77,Financial Services,Asset Management
+BRCFF,Brookfield Corporation Ltd.,0.0,1.91,40,34,76,Financial Services,Asset Management
 ITOCY,ITOCHU Corporation,-0.61,-1.02,96,73,75,Industrials,Conglomerates
 CAIXY,"CaixaBank, S.A.",-0.53,-9.86,22,26,29,Financial Services,Banks - Regional
 IBN,ICICI Bank Limited,0.11,-1.04,32,33,93,Finance,Commercial Banks
@@ -1790,7 +1788,7 @@ XIACF,Xiaomi Corporation,1.51,-3.44,36,35,26,Technology,Consumer Electronics
 XIACY,Xiaomi Corporation,2.25,-2.83,32,32,27,Technology,Consumer Electronics
 SNPS,"Synopsys, Inc.",-1.49,-5.17,4,0,30,Technology,Computer Software: Prepackaged Software
 INTU,Intuit Inc.,-0.26,-0.56,36,25,19,Technology,Computer Software: Prepackaged Software
-GLCNF,Glencore plc,3.91,5.56,100,100,50,Basic Materials,Other Industrial Metals & Mining
+GLCNF,Glencore plc,3.91,5.56,100,100,51,Basic Materials,Other Industrial Metals & Mining
 MITSF,"Mitsui & Co., Ltd.",0.0,2.44,100,100,46,Industrials,Conglomerates
 GLNCY,Glencore plc,5.83,3.48,100,100,48,Basic Materials,Other Industrial Metals & Mining
 MIELF,Mitsubishi Electric Corporation,-0.89,4.35,86,87,47,Industrials,Electrical Equipment & Parts
@@ -1819,7 +1817,7 @@ CHGCF,"Chugai Pharmaceutical Co., Ltd.",-0.23,-5.76,15,12,43,Healthcare,Drug Man
 MDLZ,"Mondelez International, Inc.",0.22,-5.45,24,28,74,Consumer Staples,Packaged Foods
 BAM,Brookfield Asset Management Ltd.,-1.94,-8.34,12,23,75,Consumer Discretionary,Other Consumer Services
 MPWR,"Monolithic Power Systems, Inc.",-1.46,1.01,33,29,82,Technology,Semiconductors
-RCL,Royal Caribbean Cruises Ltd.,-3.2,-9.72,2,4,67,Consumer Discretionary,Marine Transportation
+RCL,Royal Caribbean Cruises Ltd.,-3.2,-9.72,2,4,66,Consumer Discretionary,Marine Transportation
 ANZGF,ANZ Group Holdings Limited,0.0,-4.49,34,37,58,Financial Services,Banks - Diversified
 ROST,"Ross Stores, Inc.",-0.37,-5.63,36,37,34,Consumer Discretionary,Clothing/Shoe/Accessory Stores
 SU,Suncor Energy Inc.,0.54,1.83,81,70,84,Energy,Integrated oil Companies
@@ -1834,8 +1832,8 @@ TRPRF,TC Energy Corp,1.96,-2.13,41,39,47,Unknown,Unknown
 TRPPF,TC Energy Corp,1.56,0.74,50,49,53,Unknown,Unknown
 JPPTY,"JAPAN POST BANK Co., Ltd.",-0.4,-10.19,15,21,45,Financial Services,Banks - Regional
 NSC,Norfolk Southern Corporation,-0.63,-2.64,62,54,71,Industrials,Railroads
-JAPAF,Japan Tobacco Inc.,-1.74,4.47,50,44,41,Consumer Defensive,Tobacco
-AON,Aon plc,-0.35,-4.49,37,35,61,Finance,Specialty Insurers
+JAPAF,Japan Tobacco Inc.,-1.74,4.47,50,44,42,Consumer Defensive,Tobacco
+AON,Aon plc,-0.35,-4.49,37,35,60,Finance,Specialty Insurers
 MURGY,Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München,-0.71,-0.16,61,53,68,Financial Services,Insurance - Reinsurance
 SFBQF,SoftBank Corp.,-5.03,3.42,59,58,74,Communication Services,Telecom Services
 MKKGY,Merck KGaA,-0.64,-3.38,10,18,75,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -1882,7 +1880,7 @@ BASFY,BASF SE,-0.37,-4.17,23,29,47,Basic Materials,Chemicals
 FJIKY,Fujikura Ltd.,-2.2,-0.13,51,49,5,Industrials,Conglomerates
 MARUF,Marubeni Corporation,-0.26,-3.32,50,47,45,Industrials,Conglomerates
 VLKAF,Volkswagen AG,5.63,1.98,87,84,18,Consumer Cyclical,Auto Manufacturers
-LOBLY,Loblaw Companies Limited,-2.78,0.51,54,53,66,Consumer Defensive,Grocery Stores
+LOBLY,Loblaw Companies Limited,-2.78,0.5,54,53,66,Consumer Defensive,Grocery Stores
 DBOEY,Deutsche Börse AG,-0.61,-1.72,58,55,82,Financial Services,Financial Data & Stock Exchanges
 NTDOY,"Nintendo Co., Ltd.",-0.41,8.95,100,100,77,Communication Services,Electronic Gaming & Multimedia
 AJG,Arthur J. Gallagher & Co.,-0.73,-1.64,35,35,84,Finance,Specialty Insurers
@@ -1964,7 +1962,7 @@ NIPNF,NEC Corporation,5.31,31.8,100,100,94,Technology,Information Technology Ser
 PUK,Prudential plc,-0.82,-5.29,26,32,30,Finance,Life Insurance
 FRFHF,Fairfax Financial Holdings Limited,-0.79,6.66,100,100,88,Financial Services,Insurance - Property & Casualty
 NHOLF,"Sompo Holdings, Inc.",0.0,-3.04,42,37,87,Financial Services,Insurance - Property & Casualty
-PSZKY,Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna,0.86,-9.18,39,39,45,Financial Services,Banks - Regional
+PSZKY,Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna,0.86,-9.18,39,39,46,Financial Services,Banks - Regional
 DTGHF,Daimler Truck Holding AG,0.0,8.28,76,75,72,Industrials,Farm & Heavy Construction Machinery
 SHNDY,Schindler Holding AG,-0.84,-1.9,18,29,63,Industrials,Specialty Industrial Machinery
 JD,"JD.com, Inc.",0.49,4.3,57,52,49,Consumer Discretionary,Other Specialty Stores
@@ -2112,7 +2110,7 @@ IPOAF,"Industrias Peñoles, S.A.B. de C.V.",0.0,-4.78,42,42,11,Basic Materials,O
 BDRAF,Bombardier Inc.,-1.46,-0.01,26,20,84,Industrials,Aerospace & Defense
 LPLA,LPL Financial Holdings Inc.,-0.77,-11.28,2,10,18,Finance,Investment Bankers/Brokers/Service
 CAOVY,China Overseas Land & Investment Limited,-1.96,-1.34,52,53,33,Real Estate,Real Estate - Development
-PPERF,PT Bank Mandiri (Persero) Tbk,0.0,-15.7,12,14,14,Financial Services,Banks - Regional
+PPERF,PT Bank Mandiri (Persero) Tbk,0.0,-15.7,12,14,15,Financial Services,Banks - Regional
 FFIV,"F5, Inc.",0.1,40.56,100,100,92,Telecommunications,Computer Communications Equipment
 DGX,Quest Diagnostics Incorporated,-0.02,1.54,68,70,92,Health Care,Medical Specialities
 SW,Smurfit Westrock Plc,-2.68,-9.15,0,3,33,Consumer Discretionary,Containers/Packaging
@@ -2153,7 +2151,7 @@ SNA,Snap-on Incorporated,-1.3,-3.34,23,29,39,Consumer Discretionary,Industrial M
 HLDCY,Henderson Land Development Company Limited,0.81,-1.59,59,57,70,Real Estate,Real Estate - Diversified
 WSPOF,WSP Global Inc.,-1.34,0.92,29,32,59,Industrials,Engineering & Construction
 NPSCY,Nippon Steel Corporation,-0.66,3.41,100,100,82,Basic Materials,Steel
-BCH,Banco de Chile,0.16,-0.24,32,35,46,Finance,Commercial Banks
+BCH,Banco de Chile,0.16,-0.24,32,35,47,Finance,Commercial Banks
 NATKY,National Atomic Company Kazatomprom JSC,0.0,1.73,39,39,25,Energy,Uranium
 IVBXF,"Innovent Biologics, Inc.",1.73,-8.37,14,14,35,Healthcare,Biotechnology
 KGHPF,KGHM Polska Miedz S.A.,7.28,-2.97,67,62,14,Basic Materials,Copper
@@ -2163,7 +2161,7 @@ ARXS,"Arxis, Inc.",-2.88,-3.92,40,20,89,Industrials,Military/Government/Technica
 WLMIF,Wilmar International Limited,0.0,5.12,85,86,20,Consumer Defensive,Packaged Foods
 HALFF,HAL Holding N.V,0.0,1.82,30,31,67,Financial Services,Asset Management
 CIB,Grupo Cibest S.A.,-0.1,0.86,100,100,71,Finance,Commercial Banks
-TIIAY,Telecom Italia S.p.A.,-0.32,5.89,93,92,24,Communication Services,Telecom Services
+TIIAY,Telecom Italia S.p.A.,-0.32,5.89,93,92,25,Communication Services,Telecom Services
 GIS,"General Mills, Inc.",-0.13,-10.64,11,17,25,Consumer Staples,Packaged Foods
 KAJMY,Kajima Corporation,-0.61,1.61,76,60,29,Industrials,Engineering & Construction
 VDMCY,Vodacom Group Limited,-0.18,0.65,51,46,88,Communication Services,Telecom Services
@@ -2588,7 +2586,7 @@ COMP,"Compass, Inc.",-0.39,-9.47,4,5,67,Technology,EDP Services
 ZGN,Ermenegildo Zegna N.V.,-1.19,-33.43,0,0,17,Consumer Discretionary,Apparel
 NVTS,Navitas Semiconductor Corporation,-2.53,-20.73,0,0,8,Technology,Semiconductors
 GBCI,"Glacier Bancorp, Inc.",0.03,-13.91,7,8,26,Finance,Major Banks
-TKCOF,"Toho Co., Ltd.",0.0,-0.59,30,31,12,Communication Services,Entertainment
+TKCOF,"Toho Co., Ltd.",0.0,-0.59,30,31,13,Communication Services,Entertainment
 BYD,Boyd Gaming Corporation,-0.56,1.95,39,30,51,Consumer Discretionary,Hotels/Resorts
 KTWIF,Kurita Water Industries Ltd.,0.0,7.18,100,100,19,Industrials,Pollution & Treatment Controls
 MSM,"MSC Industrial Direct Co., Inc.",-0.74,0.41,52,48,75,Industrials,Industrial Machinery/Components
@@ -2690,7 +2688,7 @@ ADT,ADT Inc.,0.0,0.5,32,32,96,Consumer Discretionary,Diversified Commercial Serv
 LGMMY,LEG Immobilien SE,0.0,22.0,99,96,68,Real Estate,Real Estate Services
 UWMC,UWM Holdings Corporation,-7.72,-23.61,0,0,4,Finance,Finance: Consumer Services
 RDW,Redwire Corporation,-1.65,-15.92,10,11,7,Industrials,Military/Government/Technical
-TGS,Transportadora de Gas del Sur S.A.,0.63,15.92,90,91,23,Utilities,Natural Gas Distribution
+TGS,Transportadora de Gas del Sur S.A.,0.63,15.92,90,91,24,Utilities,Natural Gas Distribution
 SEB,Seaboard Corporation,2.09,-0.74,100,74,21,Industrials,Farming/Seeds/Milling
 OPEN,Opendoor Technologies Inc.,0.0,-3.39,85,80,2,Finance,Real Estate
 BDVSY,The Bidvest Group Limited,-0.35,-0.38,47,55,62,Industrials,Conglomerates
@@ -2792,7 +2790,7 @@ EMAT,Evolution Metals & Technologies Corp.,5.78,-20.11,23,25,1,Basic Materials,O
 VNT,Vontier Corporation,-0.98,-5.94,23,26,92,Industrials,Industrial Machinery/Components
 RUN,Sunrun Inc.,-2.76,11.1,78,76,15,Miscellaneous,Industrial Machinery/Components
 DSRLF,DiaSorin S.p.A.,0.0,0.0,30,31,83,Healthcare,Diagnostics & Research
-CDPYF,Canadian Apartment Properties Real Estate Investment Trust,-0.97,5.02,52,50,40,Real Estate,REIT - Residential
+CDPYF,Canadian Apartment Properties Real Estate Investment Trust,-0.97,5.02,52,50,41,Real Estate,REIT - Residential
 SPASF,SATS Ltd.,0.0,5.71,100,98,61,Industrials,Airports & Air Services
 SNNRF,Sunrise Communications AG,1.36,-2.89,24,32,36,,
 TSPCF,Cleanaway Waste Management Limited,0.0,-1.25,23,25,72,Industrials,Waste Management
@@ -3101,7 +3099,7 @@ RAPP,"Rapport Therapeutics, Inc.",-1.21,-20.72,0,0,8,Health Care,Biotechnology: 
 AGM,Federal Agricultural Mortgage Corporation,0.94,-2.98,47,47,33,Finance,Finance Companies
 ABCL,AbCellera Biologics Inc.,-0.92,-11.46,5,8,98,Health Care,Biotechnology: Pharmaceutical Preparations
 PDO,Pimco Dynamic Income Opportunities Fund,-1.31,-0.97,4,19,41,Finance,Trusts Except Educational Religious and Charitable
-FBYD,"Falcon's Beyond Global, Inc.",-4.35,42.69,67,67,4,Consumer Discretionary,Services-Misc. Amusement & Recreation
+FBYD,"Falcon's Beyond Global, Inc.",-4.35,42.69,67,67,5,Consumer Discretionary,Services-Misc. Amusement & Recreation
 TY,Tri-Continental Corporation,-0.87,-4.4,13,26,46,Finance,Finance Companies
 LGYRF,Landis+Gyr Group AG,0.0,-2.82,21,23,80,Industrials,Electrical Equipment & Parts
 PUMP,ProPetro Holding Corp.,1.04,-2.99,87,84,9,Energy,Oilfield Services/Equipment
@@ -3430,7 +3428,7 @@ SNEJF,Sony Group Corporation,-2.09,-2.2,73,60,80,Technology,Consumer Electronics
 UNCRY,UniCredit S.p.A.,-0.96,-0.14,73,63,57,Financial Services,Banks - Regional
 HNHPF,"Hon Hai Precision Industry Co., Ltd.",-0.38,-2.8,57,40,36,Technology,Electronic Components
 CFRHF,Compagnie Financière Richemont SA,-1.32,-10.34,0,2,34,Consumer Cyclical,Luxury Goods
-SPGI,S&P Global Inc.,-0.63,-0.26,52,40,75,Finance,Finance: Consumer Services
+SPGI,S&P Global Inc.,-0.63,-0.26,52,40,74,Finance,Finance: Consumer Services
 UNLYF,Unilever PLC,-1.13,-1.83,24,33,67,Consumer Defensive,Household & Personal Products
 LMT,Lockheed Martin Corporation,-0.86,3.66,82,71,85,Industrials,Military/Government/Technical
 IVSXF,Investor AB (publ),0.0,-6.28,20,20,51,Financial Services,Asset Management
@@ -3440,7 +3438,7 @@ EBGEF,Enbridge Inc.,0.0,1.23,35,34,60,Energy,Oil & Gas Midstream
 HDB,HDFC Bank Limited,1.58,-2.74,20,20,66,Finance,Commercial Banks
 IITSF,Intesa Sanpaolo S.p.A.,-0.49,-2.23,48,46,27,Financial Services,Banks - Regional
 ZIJMY,Zijin Mining Group Company Limited,7.59,3.36,100,98,21,Basic Materials,Gold
-COF,Capital One Financial Corporation,-0.31,-9.08,7,7,21,Finance,Major Banks
+COF,Capital One Financial Corporation,-0.31,-9.08,7,7,22,Finance,Major Banks
 MO,"Altria Group, Inc.",-0.84,0.5,57,48,85,Health Care,Medicinal Chemicals and Botanical Products
 BYDDY,BYD Company Limited,1.49,6.09,70,65,11,Consumer Cyclical,Auto Manufacturers
 BMO,Bank of Montreal,-1.35,-10.2,11,16,46,Finance,Commercial Banks
@@ -3565,7 +3563,7 @@ ANCTF,Alimentation Couche-Tard Inc.,-1.4,2.82,66,60,69,Consumer Cyclical,Special
 AME,"AMETEK, Inc.",-1.42,-2.73,40,2,57,Industrials,Industrial Machinery/Components
 BMWKY,Bayerische Motoren Werke Aktiengesellschaft,-0.23,5.92,81,76,32,Consumer Cyclical,Auto Manufacturers
 HCMLF,Holcim AG,0.0,-9.26,21,23,42,Basic Materials,Building Materials
-DBOEF,Deutsche Börse AG,1.38,2.18,85,74,87,Financial Services,Financial Data & Stock Exchanges
+DBOEF,Deutsche Börse AG,1.38,2.18,85,74,86,Financial Services,Financial Data & Stock Exchanges
 MCHPP,Microchip Technology Incorporated,-0.88,4.74,81,81,34,Technology,Semiconductors
 PRYMF,Prysmian S.p.A.,-2.93,-6.93,0,0,22,Industrials,Electrical Equipment & Parts
 ASMIY,ASM International NV,-0.28,-5.66,11,15,16,Technology,Semiconductor Equipment & Materials
@@ -3700,13 +3698,13 @@ FICO,Fair Isaac Corporation,-0.89,-12.45,0,1,8,Consumer Discretionary,Business S
 TWLO,Twilio Inc.,-1.5,-10.16,31,35,33,Technology,Computer Software: Prepackaged Software
 TDY,Teledyne Technologies Incorporated,-1.53,-2.29,6,12,70,Industrials,Industrial Machinery/Components
 ALMMF,Aluminum Corporation of China Limited,0.0,-7.5,25,27,9,Basic Materials,Aluminum
-KHC,The Kraft Heinz Company,0.38,-4.29,31,31,66,Consumer Staples,Packaged Foods
+KHC,The Kraft Heinz Company,0.38,-4.29,31,31,65,Consumer Staples,Packaged Foods
 VEEV,Veeva Systems Inc.,-0.13,1.98,74,56,89,Technology,Computer Software: Prepackaged Software
 NRG,"NRG Energy, Inc.",-1.75,3.04,69,66,25,Utilities,Electric Utilities: Central
 BPXXY,BPER Banca SpA,-2.44,-2.69,75,63,46,Financial Services,Banks - Regional
 TEFOF,"Telefónica, S.A.",0.0,4.08,55,61,48,Communication Services,Telecom Services
 CRCL,Circle Internet Group,1.18,-12.9,23,22,5,Finance,Finance: Consumer Services
-AMADF,"Amadeus IT Group, S.A.",-1.67,-5.34,1,4,65,Technology,Information Technology Services
+AMADF,"Amadeus IT Group, S.A.",-1.67,-5.34,1,4,64,Technology,Information Technology Services
 RJF,"Raymond James Financial, Inc.",-0.81,-6.91,1,10,43,Finance,Investment Bankers/Brokers/Service
 CCOZY,China Coal Energy Company Limited,1.83,9.86,97,93,45,Energy,Thermal Coal
 CHLSY,Chocoladefabriken Lindt & Sprüngli AG,-0.74,-1.46,7,21,21,Consumer Defensive,Confectioners
@@ -3795,7 +3793,7 @@ OKTA,"Okta, Inc.",-2.0,18.37,94,95,98,Technology,Computer Software: Prepackaged 
 ROIV,Roivant Sciences Ltd.,0.28,-8.4,23,28,95,Health Care,Biotechnology: Pharmaceutical Preparations
 LYB,LyondellBasell Industries N.V.,1.02,-14.85,15,16,26,Industrials,Major Chemicals
 TNABF,Tenaga Nasional Berhad,0.96,-0.63,99,83,59,Utilities,Utilities - Regulated Electric
-PPERY,PT Bank Mandiri (Persero) Tbk,0.58,-0.91,100,91,37,Financial Services,Banks - Regional
+PPERY,PT Bank Mandiri (Persero) Tbk,0.58,-0.91,100,91,38,Financial Services,Banks - Regional
 TQLCF,Tianqi Lithium Corporation,0.0,-31.19,4,5,3,Basic Materials,Other Industrial Metals & Mining
 ENTG,"Entegris, Inc.",-1.48,-9.25,5,0,71,Industrials,Plastic Products
 TSN,"Tyson Foods, Inc.",0.69,2.12,50,53,81,Consumer Staples,Meat/Poultry/Fish
@@ -3950,7 +3948,7 @@ JHX,James Hardie Industries plc,-1.97,-17.26,0,0,55,Industrials,Building Materia
 SKHSF,"Sekisui House, Ltd.",-0.4,-2.13,60,51,41,Consumer Cyclical,Residential Construction
 SYIEF,Symrise AG,0.0,3.17,47,42,82,Basic Materials,Specialty Chemicals
 BVVBY,Bureau Veritas SA,-0.58,-2.41,11,23,78,Industrials,Consulting Services
-TMTNF,Toromont Industries Ltd.,0.0,2.29,60,47,34,Industrials,Industrial Distribution
+TMTNF,Toromont Industries Ltd.,0.0,2.29,60,47,35,Industrials,Industrial Distribution
 SOLS,"Solstice Advanced Materials, Inc.",-1.15,-1.6,0,0,72,Industrials,Aerospace
 OSGSY,"Osaka Gas Co., Ltd.",-2.48,-0.91,62,56,57,Utilities,Utilities - Regulated Gas
 JBS,JBS N.V.,0.14,11.12,98,100,78,Consumer Staples,Meat/Poultry/Fish
@@ -4259,7 +4257,7 @@ SYRE,"Spyre Therapeutics, Inc.",-0.8,-7.46,0,2,97,Health Care,Biotechnology: Pha
 KIROY,Kumba Iron Ore Limited,-0.52,-8.89,6,11,11,Basic Materials,Steel
 VNO,Vornado Realty Trust,-2.34,1.73,37,33,75,Real Estate,Real Estate Investment Trusts
 MSSMY,MISUMI Group Inc.,0.0,3.23,45,37,75,Industrials,Tools & Accessories
-NNCHY,Nissan Chemical Corporation,0.0,-7.17,17,15,32,Basic Materials,Chemicals
+NNCHY,Nissan Chemical Corporation,0.0,-7.17,17,15,33,Basic Materials,Chemicals
 MAC,The Macerich Company,-1.95,-6.13,0,0,62,Real Estate,Real Estate Investment Trusts
 DFILF,DFI Retail Group Holdings Limited,0.0,0.0,30,31,23,Consumer Defensive,Grocery Stores
 AN,"AutoNation, Inc.",0.73,-1.76,19,28,43,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
@@ -4324,7 +4322,7 @@ ALM,Almonty Industries Inc.,1.69,14.47,100,100,15,Basic Materials,Other Metals a
 CGON,"CG Oncology, Inc.",-1.87,-22.54,0,0,86,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 MATX,"Matson, Inc.",0.01,0.58,48,48,75,Consumer Discretionary,Marine Transportation
 AUOTY,AUO Corporation,-0.16,-18.71,4,5,41,Technology,Electronic Components
-TMSNY,Temenos AG,-1.0,-7.25,36,36,47,Technology,Software - Application
+TMSNY,Temenos AG,-1.0,-7.25,36,36,48,Technology,Software - Application
 JDSPY,JD Sports Fashion Plc,4.74,-12.04,32,29,38,Consumer Cyclical,Apparel Retail
 WILWY,Wallenius Wilhelmsen ASA,0.0,0.0,30,31,95,Industrials,Marine Shipping
 NAVN,"Navan, Inc.",0.72,8.66,67,57,97,Technology,Computer Software: Prepackaged Software
@@ -4435,7 +4433,7 @@ ELFIF,E-L Financial Corporation Limited,-1.1,-5.12,37,37,68,Financial Services,I
 PTEN,"Patterson-UTI Energy, Inc.",0.54,-1.07,100,90,89,Energy,Oil & Gas Production
 GRTUF,Granite Real Estate Investment Trust,-2.67,-4.49,0,9,62,Real Estate,REIT - Industrial
 BETA,"BETA Technologies, Inc.",-1.27,-18.53,0,5,14,Industrials,Aerospace
-TAC,TransAlta Corporation,-0.59,11.2,66,53,86,Utilities,Electric Utilities: Central
+TAC,TransAlta Corporation,-0.59,11.2,66,53,85,Utilities,Electric Utilities: Central
 MANE,MANE,-0.83,5.23,56,50,98,Health Care,Biotechnology: Pharmaceutical Preparations
 RMVEY,Rightmove plc,-1.0,1.46,21,21,80,Communication Services,Internet Content & Information
 LBTYK,Liberty Global Ltd.,-3.1,9.98,74,74,78,Telecommunications,Cable & Other Pay Television Services
@@ -4705,7 +4703,7 @@ CROMF,Crombie Real Estate Investment Trust,0.46,0.2,40,41,59,Real Estate,REIT - 
 BVNRY,Bavarian Nordic A/S,-0.76,-2.88,19,30,86,Healthcare,Biotechnology
 AVVOF,Avio S.p.A.,-0.4,4.58,54,49,92,Industrials,Aerospace & Defense
 TBBK,"The Bancorp, Inc.",-2.97,-5.97,0,0,17,Finance,Major Banks
-OCDGF,Ocado Group plc,0.0,-1.28,45,45,95,Consumer Defensive,Grocery Stores
+OCDGF,Ocado Group plc,0.0,-1.28,45,45,94,Consumer Defensive,Grocery Stores
 SHHFF,The Schiehallion Fund Limited,4.98,4.98,100,0,62,,
 DAC,Danaos Corporation,-0.67,5.5,81,70,88,Consumer Discretionary,Marine Transportation
 NZTCF,Spark New Zealand Limited,-1.57,6.84,93,90,79,Communication Services,Telecom Services
@@ -4764,7 +4762,7 @@ MESO,Mesoblast Limited,0.84,-7.26,16,15,12,Health Care,Biotechnology: Biological
 GRC,The Gorman-Rupp Company,-1.67,-6.22,0,3,52,Industrials,Fluid Controls
 STC,Stewart Information Services Corporation,-1.06,-0.04,37,25,17,Finance,Specialty Insurers
 AUPH,Aurinia Pharmaceuticals Inc.,-0.49,-4.65,4,8,33,Health Care,Biotechnology: Pharmaceutical Preparations
-GTY,Getty Realty Corp.,-0.86,-0.3,29,38,44,Finance,Real Estate
+GTY,Getty Realty Corp.,-0.86,-0.3,29,38,45,Finance,Real Estate
 YLLXF,Yellow Cake plc,6.27,8.99,100,100,45,Energy,Uranium
 SNWGF,Snowline Gold Corp.,1.86,-11.01,13,12,11,Basic Materials,Gold
 SXGCF,Southern Cross Gold Consolidated Ltd.,2.06,-1.27,22,21,15,Basic Materials,Gold
@@ -4839,7 +4837,7 @@ GENB,"Generate Biomedicines, Inc.",1.35,-12.7,18,18,19,Health Care,Biotechnology
 KRKNF,Kraken Robotics Inc.,-2.99,2.25,65,59,6,Technology,Scientific & Technical Instruments
 SNDA,"Sonida Senior Living, Inc.",-0.79,14.12,98,98,79,Health Care,Hospital/Nursing Management
 SJMHF,SJM Holdings Limited,0.0,-28.57,5,5,3,Consumer Cyclical,Resorts & Casinos
-PARXF,Parex Resources Inc.,1.94,4.38,74,58,29,Energy,Oil & Gas E&P
+PARXF,Parex Resources Inc.,1.94,4.38,74,58,30,Energy,Oil & Gas E&P
 GLUE,"Monte Rosa Therapeutics, Inc.",-0.21,-8.37,25,25,9,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
 EOPSF,Electro Optic Systems Holdings Limited,-0.91,-3.92,72,69,12,Industrials,Aerospace & Defense
 ZD,"Ziff Davis, Inc.",-0.15,-6.19,11,10,57,Telecommunications,Telecommunications Equipment
